@@ -40,7 +40,7 @@ export const services = [
     description: "Professional and reliable medication administration for pets with special health needs.",
     features: ["Trained Staff", "Precise Scheduling", "Health Monitoring", "Vet Coordination"],
     image: "https://images.unsplash.com/photo-1625321171045-1fea4ac688e9"
-  ]
+  }
 ];
 
 export const reviews = [
