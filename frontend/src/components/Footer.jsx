@@ -57,13 +57,13 @@ export const Footer = () => {
           <div>
             <h3 className="text-white font-semibold mb-4">Our Services</h3>
             <ul className="space-y-2 text-sm">
-              <li>Pet Boarding</li>
-              <li>Dog Sitting</li>
-              <li>Cat Care</li>
+              <li>Private Apartment Boarding</li>
+              <li>Solo Dog Walking</li>
+              <li>In-Home Pet Sitting</li>
+              <li>Cat Care Visits</li>
               <li>Medication Administration</li>
-              <li>Short-term Care</li>
-              <li>Long-term Care</li>
-              <li>Last-minute Support</li>
+              <li>Special Needs Care</li>
+              <li>Exotic Pet Care</li>
             </ul>
           </div>
 
