@@ -16,30 +16,30 @@ export const businessInfo = {
 export const services = [
   {
     id: 1,
-    title: "Pet Boarding",
-    description: "Safe, comfortable overnight stays for your pets in a home-like environment with 24/7 care and supervision.",
-    features: ["24/7 Supervision", "Comfortable Sleeping Areas", "Daily Updates", "Medication Administration"],
+    title: "Private Apartment Boarding",
+    description: "Exclusive boarding in private apartments across Chelsea, Hell's Kitchen, and Upper West Side. Your pet stays in a home environment with no crates and no other pets - just quality time and attention.",
+    features: ["Sleep in bed with us", "Run of entire apartment", "No crates or cages", "Solo pet accommodation", "Artists who work from home", "Daily photo updates"],
     image: "https://images.unsplash.com/photo-1625321150203-cea4bee44b54"
   },
   {
     id: 2,
-    title: "Dog Sitting",
-    description: "Personalized care for your dog while you're away. Daily walks, playtime, and lots of love.",
-    features: ["Daily Walks", "Playtime & Exercise", "Feeding & Water", "Photo Updates"],
+    title: "Private Dog Walking",
+    description: "Individual walks with total attention to your dog. Dependable, safe solo walks with no group settings. Perfect for dogs who need one-on-one care or aren't comfortable with other dogs.",
+    features: ["Solo walks only", "No late-night fees", "Safety focused", "Protective of your dog", "Sweet talk and kisses included", "Flexible scheduling"],
     image: "https://images.unsplash.com/photo-1534361960057-19889db9621e"
   },
   {
     id: 3,
-    title: "Cat Care",
-    description: "Specialized care for your feline friends with attention to their unique needs and personalities.",
-    features: ["Litter Box Maintenance", "Interactive Play", "Grooming", "Quiet Environment"],
+    title: "In-Home Pet Sitting",
+    description: "For pets who prefer their own environment, we provide visits or overnight stays in your home. Perfect for cats, dogs, and exotic pets who are happiest in familiar surroundings.",
+    features: ["Cat care visits included", "Olympic string-chasing", "Feeding and litter maintenance", "Overnight stays available", "Sweet talk and lovin'", "Respectful and neat providers"],
     image: "https://images.unsplash.com/photo-1415369629372-26f2fe60c467"
   },
   {
     id: 4,
-    title: "Medication Administration",
-    description: "Professional and reliable medication administration for pets with special health needs.",
-    features: ["Trained Staff", "Precise Scheduling", "Health Monitoring", "Vet Coordination"],
+    title: "Special Needs & Medication",
+    description: "Experienced in administering shots and medication for pets with special health requirements. We handle senior pets, medical needs, and exotic animals with professional care.",
+    features: ["Experienced giving shots", "Medicine administration", "Senior pet care", "Exotic animal expertise", "Health monitoring", "Veterinarian coordination"],
     image: "https://images.unsplash.com/photo-1625321171045-1fea4ac688e9"
   }
 ];
