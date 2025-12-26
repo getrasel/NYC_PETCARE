@@ -17,10 +17,10 @@ export const Footer = () => {
               <span className="text-2xl font-bold text-white">NYC Petcare</span>
             </div>
             <p className="text-sm mb-4">
-              Professional pet care services in the heart of New York City. Trusted by pet owners since day one.
+              Keeping Manhattan's most discerning pet owners happy for over 10 years. Private apartment boarding, pet sitting, and dog walking services.
             </p>
             <div className="flex items-center space-x-2">
-              {businessInfo.badges.map((badge, index) => (
+              {businessInfo.badges.slice(0, 2).map((badge, index) => (
                 <span key={index} className="text-xs bg-blue-600/20 text-blue-400 px-2 py-1 rounded">
                   {badge.split(' ')[0]}
                 </span>
