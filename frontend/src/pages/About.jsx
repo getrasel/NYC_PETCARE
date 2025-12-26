@@ -100,28 +100,28 @@ export const About = () => {
               <div className="space-y-4">
                 {[
                   {
-                    title: '10+ Years of Experience',
-                    description: 'Extensive experience caring for pets of all types, sizes, and temperaments'
+                    title: 'Private Apartment Boarding',
+                    description: 'Exclusive accommodations in Chelsea, Hell\'s Kitchen, and Upper West Side. Your pet has the entire apartment - no crates, no other pets.'
                   },
                   {
-                    title: 'Personalized Care Plans',
-                    description: 'Every pet receives individualized attention based on their unique needs'
+                    title: 'Artists Who Work From Home',
+                    description: 'Our team consists of passionate artists who work from home, providing quality time and attention throughout the day.'
                   },
                   {
-                    title: 'Daily Photo Updates',
-                    description: "Stay connected with your pet through regular photos and video updates"
+                    title: 'Sleep in Bed With Us',
+                    description: 'Your pet is welcome to sleep beside us in our bed, helping them truly relax and feel at home during their stay.'
                   },
                   {
-                    title: 'Flexible Scheduling',
-                    description: 'Last-minute bookings welcome. We understand plans can change'
+                    title: 'Solo Dog Walks',
+                    description: 'Private, individual walks with no group settings. Perfect for dogs who aren\'t comfortable with other animals.'
                   },
                   {
-                    title: 'Medication Management',
-                    description: 'Professional administration of medications with detailed tracking'
+                    title: 'Experienced with Special Needs',
+                    description: 'Professional medication administration, shots, senior pet care, and expertise with exotic animals.'
                   },
                   {
-                    title: 'Vet Coordination',
-                    description: 'Direct communication with your vet if any health concerns arise'
+                    title: 'Outstanding Communication',
+                    description: 'Daily photo updates, call anytime to check in, we even put the phone to your pet\'s ear if you want!'
                   }
                 ].map((item, index) => (
                   <div key={index} className="flex items-start space-x-4 p-4 rounded-lg hover:bg-blue-50 transition-colors duration-200">
