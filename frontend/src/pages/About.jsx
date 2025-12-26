@@ -47,6 +47,9 @@ export const About = () => {
               <p className="text-lg text-gray-700 leading-relaxed">
                 {aboutContent.mission}
               </p>
+              <p className="text-lg text-gray-700 leading-relaxed">
+                {aboutContent.philosophy}
+              </p>
               <div className="flex flex-wrap gap-3 pt-4">
                 {businessInfo.badges.map((badge, index) => (
                   <span key={index} className="inline-flex items-center px-4 py-2 bg-blue-50 text-blue-700 rounded-full text-sm font-medium">
