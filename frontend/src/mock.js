@@ -135,24 +135,26 @@ export const galleryImages = [
 ];
 
 export const aboutContent = {
-  story: "NYC Petcare was founded by Jennifer, a lifelong animal lover with over 10 years of experience in pet care. As a women-owned business, we're proud to serve the diverse pet-loving community of New York City with compassion, professionalism, and excellence.",
-  mission: "Our mission is to provide a safe, loving, and comfortable environment for pets while their owners are away. We treat every pet as if they were our own, ensuring they receive the attention, care, and love they deserve.",
+  story: "NYC Petcare is owned and operated by Jennifer Agnifilo, an experienced pet care professional serving Manhattan's most discerning pet owners for over 10 years. Our team consists of passionate artists who work from home, allowing them to provide quality time and attention to your beloved pets. We specialize in exclusive private apartment boarding in Chelsea, Hell's Kitchen, and the Upper West Side.",
+  mission: "Our mission is simple: to give your pet a luxurious, stress-free experience while you're away. We believe pets deserve vacations too, which is why we offer private apartment boarding where your pet has the run of the entire space - no crates, no other pets, just comfort and care. Whether your pet stays with us or we come to your home, we treat them like family.",
+  philosophy: "We understand that every pet is unique. Some dogs aren't comfortable with other animals, and that's perfectly okay. Our solo dog walks and private boarding ensure your pet gets individual attention without the stress of group settings. For cats and pets who prefer their own environment, we provide attentive in-home care. We're neat, educated, and extremely respectful pet care providers who take our responsibility very seriously.",
+  team: "All our Pet Care Providers are artists who work from home, giving them the flexibility to spend quality time with your pets. We're passionate people who are crazy about animals, experienced with various species and behaviors, and committed to professional, personalized care.",
   values: [
     {
-      title: "Trust & Safety",
-      description: "Your pet's safety is our top priority with 24/7 supervision and secure facilities."
+      title: "Private, Individual Care",
+      description: "No group settings, no crates, no other pets. Your pet gets exclusive attention in a private apartment or their own home."
     },
     {
-      title: "Professional Care",
-      description: "Experienced in handling pets of all temperaments and special needs."
+      title: "Professional & Experienced",
+      description: "Over 10 years serving Manhattan pet owners. Experienced with medication, special needs, and all types of animals."
     },
     {
-      title: "Clear Communication",
-      description: "Regular updates with photos and videos so you stay connected with your pet."
+      title: "Constant Communication",
+      description: "Daily photo updates, calls to ease your worries, and immediate alerts if anything comes up. We're here for you 24/7."
     },
     {
-      title: "Inclusive Environment",
-      description: "LGBTQ+ friendly and welcoming to all pet parents in our diverse community."
+      title: "Safety & Trust",
+      description: "Outstanding references, careful matching of caregivers to pets, and keen awareness during walks to keep your pet safe."
     }
   ]
 };
