@@ -61,8 +61,19 @@ export const Contact = () => {
             {/* Contact Form */}
             <div>
               <h2 className="text-3xl font-bold text-gray-900 mb-6">Send Us a Message</h2>
-              <p className="text-gray-600 mb-8">
-                Fill out the form below and we'll get back to you within 24 hours. For immediate assistance, please call us.
+              <p className="text-gray-600 mb-4">
+                Please email us with the following information:
+              </p>
+              <ul className="list-disc list-inside text-gray-600 mb-6 space-y-2">
+                <li>Your address</li>
+                <li>Services you are seeking</li>
+                <li>Dates of care needed</li>
+                <li>Information about your pet including temperament</li>
+                <li>Daily walk schedule (for dogs)</li>
+                <li>Any special care needs</li>
+              </ul>
+              <p className="text-sm text-gray-500 mb-8">
+                * Please email before calling. Office hours are M-F 10am-11pm. Book early for holidays, please.
               </p>
 
               {submitted ? (
