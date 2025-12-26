@@ -19,14 +19,13 @@ export const Home = () => {
               </div>
               
               <h1 className="text-5xl lg:text-6xl font-bold text-gray-900 leading-tight">
-                Trusted Pet Care in the Heart of{' '}
                 <span className="bg-gradient-to-r from-blue-600 to-emerald-500 bg-clip-text text-transparent">
-                  NYC
+                  Keeping Manhattan's Most Discerning Pet Owners Happy
                 </span>
               </h1>
               
               <p className="text-xl text-gray-600 leading-relaxed">
-                Professional pet boarding and sitting services with 24/7 care. Your pets deserve the best while you're away.
+                Exclusive private apartment boarding, pet sitting, and dog walking. Over 10 years of trusted service in Chelsea, Hell's Kitchen, and Upper West Side.
               </p>
 
               <div className="flex flex-wrap gap-4">
