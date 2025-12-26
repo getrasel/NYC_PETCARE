@@ -1,15 +1,16 @@
-// Mock data for NYC Petcare website
+// Real data from NYC Petcare website
 
 export const businessInfo = {
   name: "NYC Petcare",
   rating: 5.0,
-  reviewCount: 34,
+  reviewCount: 10,
   phone: "+1 347-248-0276",
   email: "info@nycpetcare.com",
-  address: "415 W 24 St, New York, NY 10011, United States",
-  hours: "Opens at 10:00 AM",
+  address: "Manhattan, New York, NY",
+  hours: "M-F 10am-11pm",
   website: "nycpetcare.com",
-  badges: ["LGBTQ+ Friendly", "Women-Owned Business", "5-Star Rated"]
+  tagline: "Keeping the most discerning pet owners in Manhattan happy",
+  badges: ["Private Apartment Boarding", "10+ Years Experience", "5-Star Rated"]
 };
 
 export const services = [
